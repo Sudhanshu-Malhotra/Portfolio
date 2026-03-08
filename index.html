@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudhanshu Malhotra | Java Backend Developer</title>
+    <!-- Preconnect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Elements for Glassmorphism Effect -->
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container container">
+            <a href="#" class="logo">Sudhanshu<span class="accent">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About & Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-content hidden-fade">
+                <span class="greeting">Hi, my name is</span>
+                <h1 class="hero-title">Sudhanshu Malhotra.</h1>
+                <h2 class="hero-subtitle">Java Backend Developer.</h2>
+                <p class="hero-text">
+                    I'm a Computer Science undergraduate with strong knowledge of Java, Spring Boot, REST APIs, and SQL. Passionate about backend development, problem solving, and building scalable software systems.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Check out my work</a>
+                    <a href="#contact" class="btn btn-outline">Contact me</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container hidden-fade">
+                <h2 class="section-title">About Me & Skills</h2>
+                <div class="about-grid">
+                    <div class="about-text glass-panel">
+                        <p>
+                            Hello! I am a Computer Science undergraduate currently pursuing my Bachelor of Engineering at Chandigarh University (2022 - 2026). My primary focus is on backend development, where I enjoy designing robust architectures and solving complex problems.
+                        </p>
+                        
+                        <div class="education" style="margin-top: 2rem; margin-bottom: 2rem;">
+                            <h3>Education</h3>
+                            <ul style="color: var(--text-muted); font-size: 0.95rem;">
+                                <li style="margin-bottom: 0.8rem;">
+                                    <strong style="color: var(--text-main);">Chandigarh University</strong> <br>
+                                    Bachelor of Engineering in Computer Science (2022 - 2026) <br>
+                                    CGPA: 7.86
+                                </li>
+                                <li>
+                                    <strong style="color: var(--text-main);">Kendriya Vidyalaya No.4, Ambala Cantt</strong> <br>
+                                    Class XII (Science with Computer Science) (2022) <br>
+                                    85.6%
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="skills">
+                            <h3>Technical Skills:</h3>
+                            <ul class="skills-list">
+                                <li>Java, Python, SQL</li>
+                                <li>Spring Boot & REST APIs</li>
+                                <li>MySQL & PostgreSQL</li>
+                                <li>WebSocket & STOMP</li>
+                                <li>Data Structures & Algorithms</li>
+                                <li>HTML, CSS, JavaScript</li>
+                                <li>Git & Docker (Basic)</li>
+                                <li>System Design (Basic)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container hidden-fade">
+                <h2 class="section-title">Some Things I've Built</h2>
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <article class="project-card glass-panel">
+                        <div class="project-content">
+                            <span class="project-overline">Full Stack Development</span>
+                            <h3 class="project-title">Real-Time Chat Application</h3>
+                            <p class="project-description">
+                                Developed a real-time multi-user chat system using WebSocket and STOMP protocol for bidirectional communication. Implemented message broadcasting, user join/leave notifications, and integrated SockJS fallback support for browser compatibility.
+                            </p>
+                            <ul class="project-tech-list">
+                                <li>Java</li>
+                                <li>Spring Boot</li>
+                                <li>WebSocket</li>
+                                <li>Thymeleaf</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/Sudhanshu-Malhotra" target="_blank" aria-label="GitHub Link" class="icon-link">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass-panel">
+                        <div class="project-content">
+                            <span class="project-overline">Desktop App</span>
+                            <h3 class="project-title">Java Desktop Notepad Application</h3>
+                            <p class="project-description">
+                                A GUI-based text editor built using Java Swing with a menu-driven interface similar to Windows Notepad. Includes features for file creation, editing, saving, printing, and clipboard operations utilizing JFileChooser and event-driven programming.
+                            </p>
+                            <ul class="project-tech-list">
+                                <li>Java</li>
+                                <li>Swing</li>
+                                <li>AWT</li>
+                                <li>File I/O</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/Sudhanshu-Malhotra" target="_blank" aria-label="GitHub Link" class="icon-link">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card glass-panel">
+                        <div class="project-content">
+                            <span class="project-overline">Console App</span>
+                            <h3 class="project-title">ATM Management System</h3>
+                            <p class="project-description">
+                                Built a console-based ATM system implementing secure authentication using account numbers and PINs. Supports banking operations including balance inquiry, withdrawals, and deposits, relying on HashMap data structures for efficient account management.
+                            </p>
+                            <ul class="project-tech-list">
+                                <li>Core Java</li>
+                                <li>OOP</li>
+                                <li>Collections</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/Sudhanshu-Malhotra" target="_blank" aria-label="GitHub Link" class="icon-link">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container hidden-fade glass-panel contact-content" style="max-width: 800px; padding: 3rem;">
+                <span class="project-overline">What's Next?</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p style="margin-bottom: 2rem;">
+                    I'm currently looking for new opportunities in backend development. Whether you have a question, a project idea, or just want to say hi, my inbox is always open. Let's connect!
+                </p>
+                
+                <form id="contact-form" class="contact-form" style="display: flex; flex-direction: column; gap: 1.5rem; text-align: left; width: 100%;">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <input type="text" id="name" placeholder="Your Name" required style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white; font-family: var(--font-sans); outline: none;" onfocus="this.style.borderColor='var(--accent-primary)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+                        <input type="email" id="email" placeholder="Your Email" required style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white; font-family: var(--font-sans); outline: none;" onfocus="this.style.borderColor='var(--accent-primary)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+                    </div>
+                    <input type="text" id="subject" placeholder="Subject" required style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white; font-family: var(--font-sans); outline: none;" onfocus="this.style.borderColor='var(--accent-primary)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+                    <textarea id="message" rows="5" placeholder="Your Message" required style="width: 100%; padding: 1rem; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: white; font-family: var(--font-sans); resize: vertical; outline: none;" onfocus="this.style.borderColor='var(--accent-primary)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'"></textarea>
+                    
+                    <div style="display: flex; gap: 1rem; justify-content: center; margin-top: 1rem;">
+                        <button type="submit" class="btn btn-primary" style="width: 100%; max-width: 250px;">Send Message</button>
+                    </div>
+                </form>
+
+                <div style="margin-top: 3rem; display: flex; justify-content: center; gap: 2rem; color: var(--text-muted);">
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <span>malhotrasudhanshu98@gmail.com</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <span>+91 9991812468</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="social-links">
+                <a href="https://github.com/Sudhanshu-Malhotra" target="_blank" aria-label="GitHub" class="icon-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+                <a href="#" aria-label="LinkedIn" class="icon-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+            </div>
+            <p>Designed & Built by Sudhanshu Malhotra</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
